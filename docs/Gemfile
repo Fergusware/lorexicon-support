@@ -1,0 +1,22 @@
+# Local preview only — GitHub Pages does NOT use this file when it builds the
+# live site. It exists so you can serve docs/ locally with the exact same gem
+# versions GitHub Pages runs (the `github-pages` gem pins Jekyll and bundles the
+# jekyll-remote-theme plugin that docs/_config.yml relies on).
+#
+# The PAGES_REPO_NWO env var below tells the jekyll-github-metadata plugin which
+# repo it is (GitHub Pages auto-detects this in production; a local build can't,
+# so we pass it explicitly here rather than hardcoding it in _config.yml).
+#
+# Quickest path (no Ruby install needed — uses Docker):
+#   docker run --rm -e PAGES_REPO_NWO=Fergusware/lorexicon-support \
+#     -v "$PWD/docs:/site" -w /site -p 4000:4000 ruby:3.3 \
+#     bash -c "bundle install && bundle exec jekyll serve --host 0.0.0.0"
+#   then open http://localhost:4000
+#
+# Or, if you have Ruby/Bundler installed locally:
+#   cd docs && bundle install && PAGES_REPO_NWO=Fergusware/lorexicon-support bundle exec jekyll serve
+
+source "https://rubygems.org"
+
+gem "github-pages", group: :jekyll_plugins
+gem "webrick" # required for `jekyll serve` on Ruby 3.x

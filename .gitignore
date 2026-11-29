@@ -1,0 +1,10 @@
+# Jekyll local-build artifacts (docs/ is the site source)
+# Gemfile.lock is intentionally ignored: GitHub Pages does not use it (it builds
+# with its own pinned github-pages environment), so it only affects local
+# preview and bundler regenerates it on each run.
+docs/_site/
+docs/.bundle/
+docs/Gemfile.lock
+docs/.jekyll-cache/
+docs/.jekyll-metadata
+docs/.sass-cache/
