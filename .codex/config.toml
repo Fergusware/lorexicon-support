@@ -1,0 +1,3 @@
+#:schema https://developers.openai.com/codex/config-schema.json
+model = "gpt-6-luna"
+model_reasoning_effort = "high"
