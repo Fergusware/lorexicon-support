@@ -1,3 +1,10 @@
+# 3.1.18
+
+- Added a GM-only sidebar assistant for asking questions during play. It can use the active game as context, including recent chat, the current scene and combat, party members, and journal pages.
+- Expanded the GM Assistant with Pathfinder 2e character skills, identity and stat block details, inventories, spells, and spell descriptions.
+- Improved recovery when a GM Assistant conversation is interrupted or its authentication state changes, so the assistant can recover instead of remaining stuck.
+- Updated the text, reasoning, and image-generation models used by Lorexicon.
+
 # 3.0.16
 
 - Fix issue with "wedged" conversations that require a reset

@@ -5,133 +5,125 @@ title: The Lorekeeper
 
 # **📖 The Lorexicon Lorekeeper**
 
-_The keeper of your game's every detail, ever at your service_
+_A faithful counselor at the GM's side when the game is afoot_
 
 ---
 
 ### Chapter I: What Is the Lorekeeper?
 
-The Lorekeeper is your counselor in the GM's chair — a quiet voice woven into your Foundry chat that reads the **living game** before you. Where lesser advisors offer generic wisdom, the Lorekeeper studies _your_ table: the actual party, the creatures on the scene, the active encounter, the very map beneath your tokens. Ask it a question, and its answer is grounded in what is truly in play.
+The Lorekeeper is your private counselor for live Pathfinder 2e play. Open its panel in Foundry's sidebar and ask your question plainly. It can study the active game before you — party and creatures, tactical choices, recent chat, and linked campaign notes — then offer counsel. The ruling is always yours.
 
-It speaks only to you. Tactics, a creature's frailties, a point of Pathfinder 2e law, the lore scrawled in your map notes — all fall within its ken. Yet it never seizes the reins. The Lorekeeper counsels; the ruling is always yours.
+Its questions and answers stay within the panel; they do not appear in Foundry chat, and chat messages do not summon it. Only the GM may call upon this counsel.
 
-This is an **early-access enchantment**, offered first to the Guild's paid subscribers while its craft is honed. Your questions and feedback shape what it becomes.
+This **early-access enchantment** is a gift to the Guild's paid subscribers. Your questions and feedback help hone its craft.
 
 ---
 
-### Chapter II: How to Summon It
+### Chapter II: How to Call for Counsel
 
-Calling the Lorekeeper forth is as simple as speaking in the Foundry chat box:
+1. Open the Lorekeeper panel from Foundry's sidebar.
+2. Ask your question in plain language and send it along.
+3. Read the answer in the panel. When available, clickable links lead straight to the actors and journal pages it references.
 
-1. Type **`@lx `** followed by your question — for example, `@lx which encounter on this map is hardest for my party?`
-2. Send it as you would any chat message.
-3. The Lorekeeper's answer is **whispered privately back to you, the asking GM.** No players see it, and neither do your fellow GMs — the counsel is yours alone.
+One query at a time may be submitted for consideration. When it completes, the path is clear for your next inquiry.
 
-Its answers arrive with **clickable links** to the actors and journal pages they reference, so you can leap straight from advice to the creature or note in question.
-
-> **Tip:** The Lorekeeper is a **GM-only** art. Only those seated in the GM's chair may summon it.
+The panel is yours alone as GM; its answers are not posted to chat for players or fellow GMs to see.
 
 ---
 
 ### Chapter III: What It Can Counsel On
 
-The Lorekeeper reads the world as it stands and grounds every answer in what it finds:
+Behold the lore it can consult from your live game:
 
-| It can see…               | …and so it can tell you                                                                                                                          |
-| ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
-| **Your party**            | Levels, AC, HP, saves, perception, and ability modifiers                                                                                         |
-| **The scene & encounter** | The creatures present and the active encounter, with full stat blocks — attacks, damage, traits, saves, defenses, senses, speeds, and conditions |
-| **What you've marked**    | The creatures you've **selected or targeted**, when your question is about "these" foes                                                          |
-| **The map itself**        | Distances between tokens, and your scene's map notes and linked journal pages                                                                    |
-| **The rules**             | Pathfinder 2e rules questions — no need to say "PF2e," it already knows the system                                                               |
+| Game Context                     | What the Lorekeeper Can Use                                                                                                |
+| -------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| **Party**                        | Party members' levels, defenses, saves, perception, and ability modifiers                                                  |
+| **PC identity**                  | Ancestry, heritage, background, class, and deity                                                                           |
+| **PC and NPC public context**    | Languages, traits, rarity, and public descriptions                                                                         |
+| **Detailed actor stat blocks**   | Attacks, damage, defenses, senses, speeds, conditions, and skill modifiers, including Lore skills                          |
+| **Creature and party inventory** | Items, quantities, currency, and container relationships for creatures and the active PF2e party stash                     |
+| **Active scene**                 | Selected creatures, token positions/distances, each token's disposition; walls and objects are not exposed                 |
+| **Recent chat**                  | Messages visible to you as GM from a requested time window, including whispers, blind rolls, and out-of-character messages |
+| **Campaign notes**               | Scene notes and linked journal pages                                                                                       |
+| **Pathfinder 2e**                | Rules and tactical questions grounded in the context above                                                                 |
 
-_Speak your question plainly, and the Lorekeeper will reach for whatever knowledge the moment requires._
+For PCs and NPCs, it reads public descriptions and relevant identity details; private notes remain beyond its ken. If an actor has several tokens in the active scene, each token keeps its own disposition. With no active-scene token, it will not guess at one.
+
+For recent chat, name a window such as “the last 10 minutes.” The Lorekeeper measures elapsed real time, not in-game time, and can consult only messages visible to you as GM. If the window holds more messages than it can return, it tells you some were left behind.
+
+_Speak plainly, and the Lorekeeper will seek the game details that can guide its answer._
 
 ---
 
 ### Chapter IV: Counsel in Action
 
-A few incantations to show the Lorekeeper's range. Where a question concerns specific foes, **select or target their tokens first.**
+Here are a few questions to set the Lorekeeper to work. For counsel on particular foes, select or target their tokens first, or start the encounter in the combat tracker.
 
-**Threat assessment**
+**Threats and tactics**
 
-- `@lx Which of these two fights is more dangerous for my party right now?` _(select the enemy tokens first)_
-- `@lx Which enemy in the encounter is the single greatest threat, and why?`
-- `@lx Is this encounter a fair fight for a level 5 party of four, or should I scale it?`
+- `Which of these two fights is more dangerous for the party right now?` _(select the enemy tokens first)_
+- `Which enemy in the encounter is the greatest threat, and why?`
+- `Give me a three-turn opening plan for the goblins by the door.`
+- `Write a description I can provide to the party indicating their chances of succeeding in sneaking past this patrol, based on their Stealth modifiers, the guards' Perception, and current conditions.`
 
-**Tactics & planning**
+**Skills and identity**
 
-- `@lx Give me a 3-turn opening plan for the goblins by the door.`
-- `@lx If the party fights the creatures at the bridge, who should the enemies focus first?`
+- `Which PCs can speak with the occupants of this room directly, and where might language become a barrier?`
+- `The scene notes describe a shrine to Sarenrae. Which PCs' beliefs or backgrounds might help them approach its priest respectfully?`
+- `The party must scale the cliff before the patrol closes in. Based on the PCs' Athletics modifiers and current conditions, who is best equipped to lead the climb, and what obvious risks should I warn the party about?`
 
-**Single-creature analysis**
+**Inventory and recent events**
 
-- `@lx What's the most dangerous thing this ogre can do to my party, and who's most at risk?` _(select or target it)_
-- `@lx Which of the selected creatures has the highest potential damage output?`
+- `Which party member is carrying the Emberglass Key?`
+- `Can the party equip each frontline PC with a healing potion from carried gear or the stash while keeping a backup available?`
+- `What useful supplies could the party recover from this foe, and do they fill a gap in the party's current gear?` _(select the creature)_
+- `Summarize the last hour of activity in chat and highlight any critical successes or failures.`
 
-**Positioning & the map**
+**The map and your notes**
 
-- `@lx Which enemies can reach my back-line casters in a single move?`
-- `@lx Summarize what my map notes and linked journals say about this room before my party explores it.`
-
-**Party readiness**
-
-- `@lx Against the enemies in this encounter, which of the party members is most exposed, and to what?`
-- `@lx What kind of attack would put the biggest dent in the party right now?`
+- `Based on token distances and current HP, which PCs are within 15 feet of multiple enemies and most at risk this round?`
+- `Considering the linked journal notes and what is on this scene, what should I foreshadow before the party opens the door?`
 
 **Rules**
 
-- `@lx What are the rules for hiding?`
-- `@lx How does counteracting work for the party's wizard?`
+- `What are the rules for hiding?`
+- `What should I check before ruling on this monster's Grab against the front-line PC?`
 
 ---
 
-### Chapter V: Getting the Sharpest Counsel
+### Chapter V: Sharpening the Counsel
 
-The Lorekeeper is keenest when you help it scope the question. For matters concerning a _specific_ fight or band of foes:
+Give the Lorekeeper a clear mark to follow:
 
-- **Select the creatures you mean** before you ask.
-- **Start the encounter** in the combat tracker.
-- Or model each fight as its own encounter.
+- **Select the creatures you mean** before asking about specific foes.
+- **Start the encounter** in the combat tracker for encounter-scoped questions.
+- **Name the time window** when asking about recent chat, such as “the last 10 minutes.”
+- **Ask directly about skills, gear, or identity** when those details matter to your question.
 
-Give it a clear target, and its counsel sharpens accordingly. When the situation is murky — say you ask "Which of these two fights" but the creatures aren't plainly separated — the Lorekeeper will describe what it sees and ask you to confirm rather than guess at your meaning. An honest "let me make sure I follow" beats a confident wrong answer.
+When the scene is unclear, the Lorekeeper may tell you what it sees and ask for confirmation instead of guessing. A clear target helps its counsel find the mark.
 
 ---
 
-### Chapter VI: Memory, and When to Say `@lx reset`
+### Chapter VI: Conversation Memory
 
-The Lorekeeper **remembers your conversation.** Follow-up questions build on earlier ones, and its memory persists across the session — it even survives a browser reload. This is its greatest strength… and its sharpest footgun.
+Follow-up questions can build on earlier turns. The visible transcript remains at hand when you switch sidebar tabs or close and reopen the panel during the same Foundry session. Such memory serves well — until the board changes and old details linger. If the Lorekeeper names a creature, grouping, or position no longer true, use the panel's reset control to begin afresh.
 
-Because it holds onto everything said earlier, the **facts and groupings it established on a previous turn linger** — and it may answer a fresh question from that remembered picture instead of re-reading the current board.
+After a browser reload, the Lorekeeper can continue the conversation, though the panel does not (yet) restore its visible transcript. After six hours without activity, that conversation expires.
 
-Picture it: early on, you ask about a sprawling battlefield, and the Lorekeeper names a particular creature the standout threat. Later you trim the fight down to just the creatures in the combat tracker and ask, "which enemy in the encounter is the biggest threat?" — and it still names the old creature, though that foe is no longer in the fight. It isn't being stubborn; it's faithfully reusing what it remembers rather than re-checking the field.
-
-The remedy is a single command: **`@lx reset`** begins a brand-new conversation, its memory wiped clean. Reach for it whenever the tactical picture has changed, including when:
-
-- You've started a new combat, switched scenes, or moved to a different fight.
-- You've added, removed, or repositioned tokens since your earlier questions.
-- An answer references creatures, groups, or positions that are no longer accurate.
-- You're changing topics entirely and don't want earlier context bleeding in.
-
-A sound rule of thumb: **one conversation per scene or encounter.** When the board resets, reset the Lorekeeper.
+A sound rule of thumb: keep one conversation to a scene or encounter, and reset it when the tactical picture changes.
 
 Two related truths worth keeping:
 
-- **"In the encounter" means the combat tracker.** For encounter-scoped questions, the Lorekeeper considers only the creatures in the active combat. A creature standing on the map but absent from the tracker won't be counted. If an answer looks off, check that the right creatures are truly in the encounter — or select the ones you mean.
-- **Ungrouped foes are a best guess.** If you haven't selected creatures or started an encounter, the Lorekeeper clusters tokens by proximity and labels the groups itself. Confirm those groups match what you intended before trusting a "which group" answer.
+- **“In the encounter” means the combat tracker.** A creature on the map but absent from active combat is not counted for encounter-scoped questions. Select it if you want it considered.
+- **Ungrouped foes are a best guess.** Without selected creatures or an active encounter, the Lorekeeper may group tokens by proximity. Check that those groupings fit your intent.
 
 ---
 
 ### Chapter VII: Scope, Limits & Early Access
 
-A few honest words on what the Lorekeeper is — and is not:
-
-- **A counselor, never a commander.** It surfaces defenses, weaknesses, and options. It will never decide or foretell what your enemies will do — that judgment belongs to you, the GM.
-- **Bound to your game.** It answers questions about your current Pathfinder 2e table and nothing else. Idle riddles and general trivia are politely declined.
-- **An early art, still maturing.** The Lorekeeper is in its early days; treat its counsel as a knowledgeable second opinion, not gospel. Sanity-check its answers — and verify exact rulings against the book where they may introduce adverse outcomes for the party, for even a learned keeper can misremember a fine point of law.
-
-**On access and cost:** The Lorekeeper is a **GM-only perk for the Guild's paid subscription tiers**, offered as an early-access gift while we gather feedback. For now, consulting it is **unmetered** — it spends none of your monthly creation allotment. _As the feature matures, this will change; we'll give you fair warning before any such shift._
-
----
+- **A counselor, never a commander.** The Lorekeeper offers guidance and options; you, the GM, decide what comes next.
+- **A wise second opinion, not an oracle.** It may misread the board or misremember a rule. Check its counsel and consult the rulebook when an exact ruling matters.
+- **For the game at your table.** Its arts are trained on your current Pathfinder 2e game, not general trivia.
+- **A GM-only gift.** Paid subscribers may consult the early-access Lorekeeper without spending monthly creation allotments.
 
 _Go forth, good GM, with a faithful advisor at your side. May its counsel sharpen your every ruling — and yet the final word shall always be yours._

@@ -183,23 +183,31 @@ Should the forge's search prove fruitless (perchance a most peculiar thematic de
 
 **Q: What is the Lorekeeper, and how do I use it?**
 
-**A:** The Lorekeeper is the counselor standing behind the GM's chair — a voice woven into your Foundry chat that reads your _living_ game and answers questions about it. Type **`@lx `** followed by your question in the chat box (for instance, `@lx Which enemy is the greatest threat to my party?`), and its answer is whispered privately back to you alone. It grounds its counsel in the actual party, the creatures on the scene, the active encounter, token distances, and your map notes — and it fields Pathfinder 2e rules questions besides. For the full guide, see [The Lorekeeper](Lorekeeper).
+**A:** Aye, open the GM-only Lorekeeper panel from Foundry's sidebar and ask your question plainly. Questions and answers stay in the panel, not chat. The Lorekeeper can consult your party and creatures, skills and inventory, recent GM-visible chat, the active scene, and linked notes to guide live Pathfinder 2e play. Behold the [full Lorekeeper guide](Lorekeeper) for examples and details.
 
 **Q: Who can use the Lorekeeper?**
 
-**A:** Only those seated in the GM's chair — it is a **GM-only** art. At present it is offered to the Guild's **paid subscription tiers** as an early-access enchantment, granted first to our patrons while its craft is honed.
+**A:** Only those seated in the GM's chair may consult it. The Lorekeeper is an **early-access enchantment** for the Guild's **paid subscription tiers**.
 
 **Q: Does consulting the Lorekeeper cost me any creations?**
 
-**A:** Not a single spell slot — for now. Throughout this early-access period the Lorekeeper is **unmetered**, spending none of your monthly creation allotment. _As the feature matures, this will change; we'll give you fair warning before any such shift._
+**A:** Not a single spell slot! The Lorekeeper is **unmetered** during early access and spends none of your monthly creation allotment.
 
 **Q: Can my players or other GMs see what I ask the Lorekeeper?**
 
-**A:** Never. Every question and every answer is whispered privately to you, the asking GM. No player and no fellow GM glimpses the exchange — your counsel is yours alone.
+**A:** Your question and answer remain in your GM-only Lorekeeper panel. Take heed, though: when you ask it to review recent play, it can consult chat messages visible to you as GM, including whispers, blind rolls, and out-of-character messages.
 
-**Q: Why did the Lorekeeper give me a stale answer about creatures that aren't on my board anymore?**
+**Q: Why did the Lorekeeper give me a stale answer about creatures that aren't in the encounter anymore?**
 
-**A:** Because it remembers. The Lorekeeper holds onto your whole conversation, so facts and groupings it established earlier can linger and color a later answer — even after you've changed the scene or trimmed the fight. The cure is a single command: type **`@lx reset`** to begin a fresh conversation with its memory wiped clean. A good habit is one conversation per scene or encounter; when the board resets, reset the Lorekeeper. See the [Lorekeeper guide](Lorekeeper) for the full tale of memory and when to reset.
+**A:** Earlier details can linger after the board changes. Use the panel's reset control to begin anew; one conversation per scene or encounter is a sound rule of thumb. After a browser reload, the Lorekeeper can continue the conversation, though its visible transcript is not restored. See the [Lorekeeper guide](Lorekeeper) for the full counsel on memory.
+
+**Q: What character and creature details can the Lorekeeper use?**
+
+**A:** Behold a wealth of useful context: PC ancestry, heritage, background, class, and deity; languages, traits, rarity, and public descriptions for PCs and NPCs; creature skills, including Lore skills; and creature or party-stash inventory. It can also consider each active-scene token's disposition. Private actor notes are not included.
+
+**Q: Can the Lorekeeper review recent game chat?**
+
+**A:** Aye. Name a window, such as the last 10 minutes. The Lorekeeper measures elapsed real time and can see messages visible to you as GM, including whispers, blind rolls, and out-of-character messages. If the window holds more messages than it can return, it tells you some were omitted. It does not post, edit, or delete chat messages.
 
 ---
 

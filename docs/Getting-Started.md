@@ -118,9 +118,9 @@ _No further import rituals are required to begin using your creation._
 
 ### Chapter IX: Consulting the Lorekeeper _(Foundry VTT)_
 
-Beyond the forge lies a second counsel, woven into your Foundry chat: the **Lorekeeper**. Type **`@lx `** followed by a question — say, `@lx Which enemy is the greatest threat to my party?` — and it answers in a private whisper, grounded in your living game: the party, the creatures on the scene, the active encounter, token distances, your map notes, and the rules of Pathfinder 2e. It advises; the ruling is always yours.
+Beyond the forge awaits a second counsel: the **Lorekeeper**, a GM-only panel in Foundry's sidebar. Ask it plainly about your live Pathfinder 2e game — party tactics, creature skills, inventory, recent chat, or the lore in linked notes. Its answers stay in the panel. It advises; the ruling is yours.
 
-The Lorekeeper is a **GM-only** art, offered as an **early-access gift to paid subscribers** and **unmetered** for now — it spends none of your monthly creation allotment. One word of wisdom: it remembers your conversation, so type **`@lx reset`** whenever the scene changes and you want a fresh read of the board.
+This **early-access enchantment for paid subscribers** is **unmetered** and spends none of your monthly creation allotment. The Lorekeeper remembers your conversation, so use its reset control when the scene changes and you seek a fresh reading of the board.
 
 For the full guide — what it can answer, how to scope your questions, and when to reset — see [The Lorekeeper](Lorekeeper).
 

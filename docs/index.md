@@ -38,7 +38,7 @@ Not sure what to write — or want to sharpen the prompt you have? The Prompt Ad
 
 ## 📖 The Lorekeeper
 
-Your in-game counselor for the GM's chair. Type `@lx` in Foundry chat to ask about the fight before you, a creature's weak saves, a point of PF2e law, or your map's lore — and receive private counsel grounded in your living game. An early-access gift for the Guild's subscribers.
+Behold your GM-only counselor for live Pathfinder 2e play. Open the Lorekeeper panel in Foundry's sidebar to ask about tactics, creature and party details, recent GM-visible chat, or campaign notes. An early-access enchantment for the Guild's paid subscribers.
 
 [→ Meet the Lorekeeper](Lorekeeper)
 
